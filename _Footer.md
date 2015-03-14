@@ -1,5 +1,5 @@
 
 ***
-Maria Belen Dominguez Diaz
-Federico Marcos Peretti
-Igor Ovchinnikov
+* Maria Belen Dominguez Diaz
+* Federico Marcos Peretti
+* Igor Ovchinnikov
